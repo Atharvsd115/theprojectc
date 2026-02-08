@@ -1,0 +1,67 @@
+{
+  "users": [
+    {
+      "id": "53d738da-5775-4b91-8baa-e53ef625907c",
+      "name": "atharv sunil deahmukh",
+      "email": "atharvto2006@gmail.com",
+      "passwordHash": "Manager",
+      "role": "member"
+    },
+    {
+      "id": "71e64742-a75a-4124-8823-9e4ba0ba6cda",
+      "name": "Alice",
+      "email": "alice@example.com",
+      "passwordHash": "password123",
+      "role": "member"
+    },
+    {
+      "id": "7aa9f225-925f-4032-9dec-40304e57746e",
+      "name": "Bob",
+      "email": "bob@example.com",
+      "passwordHash": "password123",
+      "role": "member"
+    }
+  ],
+  "workspaces": [
+    {
+      "id": "58fd2f1f-48b6-49dd-b1dc-bccd3e653313",
+      "name": "ar",
+      "members": [
+        "53d738da-5775-4b91-8baa-e53ef625907c"
+      ],
+      "joinCode": "WXBR2J"
+    },
+    {
+      "id": "486e4a18-2832-4240-be27-53492d45ee17",
+      "name": "Team Alpha",
+      "members": [
+        "71e64742-a75a-4124-8823-9e4ba0ba6cda"
+      ],
+      "joinCode": "33QZCA"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "62e7abd9-60b0-4c1a-a6dc-4c543511f83e",
+      "workspaceId": "58fd2f1f-48b6-49dd-b1dc-bccd3e653313",
+      "title": "have sex",
+      "status": "todo"
+    }
+  ],
+  "messages": [
+    {
+      "id": "5ff4aa5a-d376-4b35-9741-b7e245166cc7",
+      "workspaceId": "486e4a18-2832-4240-be27-53492d45ee17",
+      "userId": "71e64742-a75a-4124-8823-9e4ba0ba6cda",
+      "content": "Hello Team, this is Alice",
+      "createdAt": "2026-02-08T12:14:01.239Z"
+    },
+    {
+      "id": "b76a035a-c848-44e3-88fd-186850c33d82",
+      "workspaceId": "486e4a18-2832-4240-be27-53492d45ee17",
+      "userId": "7aa9f225-925f-4032-9dec-40304e57746e",
+      "content": "Hi Alice, this is Bob",
+      "createdAt": "2026-02-08T12:14:04.870Z"
+    }
+  ]
+}

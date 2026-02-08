@@ -1,0 +1,16 @@
+.card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: border-color 0.2s ease;
+}
+
+.card:hover {
+    border-color: #3f3f46;
+    /* slightly lighter border on hover */
+}
+
+.padded {
+    padding: 24px;
+}
